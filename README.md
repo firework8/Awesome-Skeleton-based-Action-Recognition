@@ -70,8 +70,9 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - Amplify, Aggregate, and Adjust: VideoMAE-based Holistic-Subtle Aggregation for Micro-Action Recognition [[paper](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4985.pdf)]
 
 **NeurIPS**
-- Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning [[paper](https://arxiv.org/pdf/2603.10648)] [[code](https://github.com/KAIST-VICLab/SLiM)]
-- PoseBridge: Bridging the Skeletonization Gap for Zero-Shot Skeleton-Based Action Recognition [[paper](https://arxiv.org/abs/2605.11497)] [[code](https://github.com/hyeon0819/PoseBridge)]
+- Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning [[paper](https://openreview.net/forum?id=KUcwclmRbm#discussion)] [[code](https://github.com/KAIST-VICLab/SLiM)]
+- PoseBridge: Bridging the Skeletonization Gap for Zero-Shot Skeleton-Based Action Recognition [[paper](https://openreview.net/forum?id=GqheFyyPQn#discussion)] [[code](https://github.com/hyeon0819/PoseBridge)]
+- Learning a Task-Adaptive Low-Dimensional Semantic Space for Improved Visual Classification [[paper](https://openreview.net/forum?id=Yzl6jqkOM4#discussion)]
 
 **ICLR**
 - Curvature-Guided Task Synergy for Skeleton based Temporal Action Segmentation [[paper](https://openreview.net/forum?id=Vgh30npuN3)] [[code](https://github.com/kong-johnny/CurvSeg)]
@@ -92,7 +93,11 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - Decomposing Prompts, Composing Actions: A Multi-Granularity Prompting Approach for Incremental Action Learning [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/37326)]
 
 **ACM MM**
-- GenPrior: Unleashing Text-to-Motion Generative Priors for Zero-Shot Skeleton-based Action Recognition [[paper](https://arxiv.org/abs/2608.02236)] [[code](https://github.com/jidongkuang/GenPrior)]
+- GenPrior: Unleashing Text-to-Motion Generative Priors for Zero-Shot Skeleton-based Action Recognition [[paper](https://dl.acm.org/doi/10.1145/3767308.3835514)] [[code](https://github.com/jidongkuang/GenPrior)]
+- BiPartFormer: Bipartite Graph Interaction and Dynamic Part-Alignment for Transformer-Empowered Zero-Shot Skeleton-Based Action Recognition [[paper](https://dl.acm.org/doi/10.1145/3767308.3835118)]
+- MultiWin-RealAnchorMix: Sim-to-Real Skeleton-Based Human Activity Recognition under Limited Real Supervision [[paper](https://dl.acm.org/doi/10.1145/3767308.3835437)]
+- Spatio-Temporal Complementary Repair GCN for Skeleton-Based Action Recognition Under Non-Ideal Condition [[paper](https://dl.acm.org/doi/epdf/10.1145/3767308.3836345)]
+- HRaLLM: Hyperbolic Rough Aware Large Language Model for Multimodal Action Reasoning [[paper](https://dl.acm.org/doi/10.1145/3767308.3836140)]
 
 **IJCAI**
 - Neurosymbolic Framework for Concept-Driven Logical Reasoning in Skeleton-Based Human Action Recognition [[paper](https://arxiv.org/pdf/2605.07140)] [[code](https://github.com/Mr-TalhaIlyas/REASON)]
@@ -158,6 +163,7 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 **TMM**
 - Multi-modality Progressive Prompt Learning for Enhancing Skeleton-Based Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11661679)] [[code](https://github.com/imustwangxin/MPPL)]
 - STAR: Skeletal Token Alignment and Rearrangement for Interaction Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11370261)] [[code](https://github.com/Necolizer/STAR)]
+- HyToF-Net: Hybrid Topology and Time-Frequency Modeling for Skeleton Micro-Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11806857)] [[code](https://github.com/githubzjj1/HyToF-Net)]
 - Ranking-based Self-Supervised Representation Learning for Skeleton-based Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11353928)]
 - Topology-Evolving Semantic Adaptation for Few-Shot Class-Incremental Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11563642)]
 - CrossDiffAE: Cross-Modal Masked Diffusion Autoencoding for Zero-Shot Skeleton Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11594951)]
@@ -170,6 +176,7 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - STAR++: Region-aware Conditional Semantics via Interpretable Side Information for Zero-Shot Skeleton Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11339971)] [[code](https://github.com/cseeyangchen/STAR_pp)]
 - Prompted Contrastive Learning for Skeleton-based Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11474961)] [[code](https://mic.tongji.edu.cn/9e/73/c9778a368243/page.htm)]
 - Quality-Preserving Imperceptible Adversarial Attack on Skeleton-based Human Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11560959)] [[code](https://github.com/mrzzy2021/QualityPreservingAttack)]
+- WST-SGCN: Wavelet-Based Spatial-Temporal Spectral Graph Convolutional Networks for Skeleton-Based Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11782854)] [[code](https://github.com/wordlyfish/WST-SGCN)]
 - Dynamic Prompting Spatial Temporal Actor Transformer for Fine-grained Skeleton-based Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11328855)]
 - Constant-invariant Information Guided Augmented Spatiotemporal Networks for Skeleton-Based Action Recognition [[paper](https://ieeexplore.ieee.org/abstract/document/11422982)]
 - Do Skeleton Parts Have a Voice? Unlocking Semantic Cues in Action Understanding Through Multimodal Alignment [[paper](https://ieeexplore.ieee.org/abstract/document/11664513)]
@@ -178,6 +185,7 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - RelPosGAR: Hierarchical relative position-aware interaction modeling for weakly supervised skeleton-based group activity recognition [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326002165)] [[code](https://github.com/li-lindong/RelPosGAR)]
 - NeuroPath: Brain-Inspired Dual-Pathway Graph Convolutional Networks for Skeleton-Based Action Recognition [[paper](https://arxiv.org/abs/2608.17487)] [[code](https://github.com/ZhouKanglei/NeuroPath)]
 - Pose2Point: Bridging human poses and point clouds for unified action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S003132032601914X)] [[code](https://github.com/jolin830/Pose2Point)]
+- Generalized zero-shot skeleton action recognition with compositional motion-attribute primitives  [[paper](https://www.sciencedirect.com/science/article/abs/pii/S0031320326023836)] [[code](https://github.com/daf917/gzsl-skeleton)]
 - Frequency-Aware Spatio-Temporal Topology Learning for Skeleton-Based Human Activity Recognition [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326001093)]
 - ST-VA-AR: Learning velocity-aware action representations with mixture of spatiotemporal attention [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326001652)]
 - Lightweight adaptive pseudo-augmented graph convolutional network for skeleton-based gesture and action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S0031320326009829)]
@@ -204,6 +212,8 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - Visual Anchoring in Diffusion: Multimodal Zero-Shot Skeleton Action Recognition [[paper](https://arxiv.org/abs/2608.04623)] [[code](https://github.com/ZehaoBao/TDSM-MM)]
 - Orthogonal Ensembles and Tested Explanations for Performer-Independent Body-Motion Emotion Recognition [[paper](https://arxiv.org/abs/2609.02510)] [[code](https://github.com/nawta/diema-challenge)]
 - One for All: Generalist Foundation Model for Cross-Sensor Skeleton Representation Learning [[paper](https://arxiv.org/abs/2609.07078)] [[code](https://github.com/KAIST-VICLab/SOfA)]
+- DiMoP: Diffusion-Driven Motion Representation Learning With Frame-Level Pseudo-Classification for Skeleton-Based Action Recognition [[paper](https://arxiv.org/abs/2609.35444)] [[code](https://github.com/ShanakaRG/DiMoP-Diffusion-Driven-Motion-Representation-Learning-for-Skeleton-Based-Action-Recognition)]
+- MoSk: A Unified Motion-Skeleton Foundation Model for Human Motion Understanding and Generation [[paper](https://arxiv.org/abs/2611.34022)] [[code](https://github.com/KAIST-VICLab/MoSk)]
 - Variational Contrastive Learning for Skeleton-based Action Recognition [[paper](https://arxiv.org/abs/2601.07666)]
 - ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning [[paper](https://arxiv.org/abs/2602.06251)]
 - Skarimva: Skeleton-based Action Recognition is a Multi-view Application [[paper](https://arxiv.org/abs/2602.23231)]
@@ -222,9 +232,14 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - Skeleton-based Zero-Shot Spatio-Temporal Action Localization via Weakly-Supervised Pretraining [[paper](https://arxiv.org/abs/2608.25701)]
 - MASQ: Mask-Aware Spatiotemporal Quantization for Unsupervised Skeleton Action Segmentation [[paper](https://arxiv.org/abs/2608.29891)]
 - PhysioAI: Clinical Knowledge-Guided Semantic Supervision for Skeleton-Based Physiotherapy Action Recognition [[paper](https://arxiv.org/abs/2609.12491)]
-- DiMoP: Diffusion-Driven Motion Representation Learning With Frame-Level Pseudo-Classification for Skeleton-Based Action Recognition [[paper](https://arxiv.org/abs/2609.35444)]
 - ProMoDD: Dataset Distillation for 3D Human Motion via Prototype-Conditioned Diffusion Models [[paper](https://arxiv.org/abs/2610.16134)]
 - StickFigure: Enabling Pose-Only IoT Cameras for Privacy-Preserving Edge Vision [[paper](https://arxiv.org/abs/2610.34130)]
+- MIRAGE: Motion Identity Reduction via Autoregressive Generative Encoding for Privacy-Preserving Skeleton-based Motion Data [[paper](https://arxiv.org/abs/2611.22200)]
+- Crafting the Difference, Grounding the Evidence: Discriminative Concept Learning for Zero-Shot Skeleton Action Recognition [[paper](https://arxiv.org/abs/2611.27135)]
+- Don't Miss the Forest for the Trees: Zero-Shot Skeleton Action Recognition with Hyperbolic Hierarchical Semantic Prototypes [[paper](https://arxiv.org/abs/2611.31877)]
+- Cayley-Reparameterized Graph Convolutional Networks for Active Learning [[paper](https://arxiv.org/abs/2611.41744)]
+- Composite Stability of Graph ConvNets [[paper](https://arxiv.org/abs/2612.00213)]
+- Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition [[paper](https://arxiv.org/abs/2612.01155)]
 
 
 ### 2025
@@ -334,9 +349,9 @@ Statistics: 🔥 relatively highly cited | ⭐ code is available and star > 100
 - A Generically Contrastive Spatiotemporal Representation Enhancement for 3D Skeleton Action Recognition [[paper](https://www.sciencedirect.com/science/article/pii/S0031320325001815)] [[code](https://github.com/zhshj0110/CSRE)]
 - Dual-decoder collaborative learning with multi-hybrid view augmentation for self-supervised 3D action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S003132032501012X)] [[code](https://github.com/Yingfei-Wu/DDC)]
 - Zero-Shot Skeleton-based Action Recognition with Dual Visual-Text Alignment [[paper](https://www.sciencedirect.com/science/article/abs/pii/S0031320325010039)] [[code](https://github.com/jidongkuang/DVTA)]
+- THTFormer: Topology-adaptive hypergraph transformer network for skeleton-based action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S003132032500785X)] [[code](https://github.com/mamunan/THTFormer-main)]
 - SAM-Net: Semantic-assisted multimodal network for action recognition in RGB-D videos [[paper](https://www.sciencedirect.com/science/article/pii/S0031320325003851)]
 - Skeleton-prompt: A cross-dataset transfer learning approach for skeleton action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S003132032500545X)]
-- THTFormer: Topology-adaptive hypergraph transformer network for skeleton-based action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S003132032500785X)]
 - Hierarchical kernel decoupling for graph convolution: Enhancing skeleton-based action recognition through structured representation [[paper](https://www.sciencedirect.com/science/article/pii/S0031320325013159)]
 - RL-GTN: A reinforced divergence-optimized graph transformer network for skeleton-based action recognition [[paper](https://www.sciencedirect.com/science/article/pii/S0031320325013445)]
 
@@ -1147,6 +1162,6 @@ With all the resources available on the github website, this paper list is compr
 - [caglarmert/MOT-Research/wiki/Awesome-Action-Recognition](https://github.com/caglarmert/MOT-Research/wiki/Awesome-Action-Recognition)
 - [shuangshuangguo/skeleton-based-action-recognition-review](https://github.com/shuangshuangguo/skeleton-based-action-recognition-review)
 
-## Last update: Nov 7, 2026
+## Last update: Dec 9, 2026
 
 ## Feel free to contact me if you find any interesting paper is missing.
